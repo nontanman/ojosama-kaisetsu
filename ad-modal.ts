@@ -26,12 +26,16 @@ interface AdConfig {
   modalEnabled: boolean;
   /** モーダルを表示するまでの遅延（ミリ秒） */
   modalDelayMs: number;
+  /** 広告予約枠（プレースホルダ）の見た目を表示するか（当面は false で非表示。
+   *  スロット要素はDOMに残るため、true に戻せばそのまま表示されます） */
+  showPlaceholders: boolean;
 }
 
 /** ===== 広告まわりの設定（切り替えはここ1か所だけ） ===== */
 const AD_CONFIG: AdConfig = {
   modalEnabled: false,
   modalDelayMs: 5000,
+  showPlaceholders: false,
 };
 
 interface AdModalElements {
@@ -133,6 +137,15 @@ interface AdModalElements {
     }, AD_CONFIG.modalDelayMs);
   }
 
+  function initAdPlaceholders(): void {
+    // 非表示の間は <html> に目印クラスを付けるだけ。
+    // スロット要素はDOMに残し、ad.css 側で見た目だけを消します
+    if (!AD_CONFIG.showPlaceholders) {
+      document.documentElement.classList.add("ad-placeholders-hidden");
+    }
+  }
+
+  initAdPlaceholders();
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", initAdModal);
   } else {

@@ -1,7 +1,8 @@
 // src/ad-modal.ts
 var AD_CONFIG = {
   modalEnabled: false,
-  modalDelayMs: 5000
+  modalDelayMs: 5000,
+  showPlaceholders: false
 };
 (() => {
   const AD_MODAL_CLOSE_TRANSITION_MS = 480;
@@ -83,6 +84,12 @@ var AD_CONFIG = {
       openAdModal(elements);
     }, AD_CONFIG.modalDelayMs);
   }
+  function initAdPlaceholders() {
+    if (!AD_CONFIG.showPlaceholders) {
+      document.documentElement.classList.add("ad-placeholders-hidden");
+    }
+  }
+  initAdPlaceholders();
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", initAdModal);
   } else {
