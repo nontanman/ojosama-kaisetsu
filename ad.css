@@ -1,0 +1,155 @@
+/* ============================================================
+   お嬢様が解説しますわ — 広告まわりの共通スタイル
+   - .ad-slot   : 記事内・トップ内の広告予約枠（固定高さで領域を確保し、
+                  実広告に差し替えてもレイアウトが崩れないようにします）
+   - .ad-modal  : 表示5秒後に上からスライドインする広告モーダル
+   配色はサイト本体のCSS変数（さくら: 白＋ピンク）をそのまま使います。
+   ============================================================ */
+
+/* ---------- 広告予約枠（プレースホルダ） ---------- */
+.ad-slot {
+  margin: 28px auto;
+  max-width: 100%;
+}
+.ad-slot__label {
+  margin: 0 0 6px;
+  font-size: 11px;
+  letter-spacing: .18em;
+  color: var(--ink-3, #a87a8e);
+  text-align: center;
+}
+.ad-slot__body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-2, #fdf0f4);
+  border: 1px dashed var(--line-strong, #e8a9bf);
+  border-radius: var(--radius, 14px);
+  overflow: hidden;
+}
+/* 横長枠（上部・下部）: リーダーボード相当の高さを固定で確保 */
+.ad-slot--top .ad-slot__body,
+.ad-slot--bottom .ad-slot__body {
+  height: 120px;
+}
+/* 本文中枠: レクタングル相当の高さを固定で確保 */
+.ad-slot--mid .ad-slot__body {
+  height: 250px;
+}
+.ad-slot__placeholder {
+  margin: 0;
+  font-size: 13px;
+  color: var(--ink-3, #a87a8e);
+  letter-spacing: .08em;
+}
+@media (max-width: 640px) {
+  .ad-slot--top .ad-slot__body,
+  .ad-slot--bottom .ad-slot__body {
+    height: 100px;
+  }
+  .ad-slot--mid .ad-slot__body {
+    height: 250px;
+  }
+}
+
+/* ---------- 広告モーダル ---------- */
+.ad-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9990;
+}
+.ad-modal[hidden] {
+  display: none;
+}
+.ad-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(61, 34, 48, .45);
+  opacity: 0;
+  transition: opacity .45s ease;
+}
+.ad-modal.is-open .ad-modal__backdrop {
+  opacity: 1;
+}
+.ad-modal.is-closing .ad-modal__backdrop {
+  opacity: 0;
+}
+/* パネル: 画面上部に張り付き、高さは画面の約半分 */
+.ad-modal__panel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 50vh;
+  max-height: 520px;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface, #ffffff);
+  border-bottom: 3px solid var(--line-strong, #e8a9bf);
+  border-radius: 0 0 var(--radius-lg, 20px) var(--radius-lg, 20px);
+  box-shadow: 0 24px 48px -16px rgba(166, 38, 84, .35);
+  transform: translateY(-103%);
+  transition: transform .45s ease;
+}
+.ad-modal.is-open .ad-modal__panel {
+  transform: translateY(0);
+}
+.ad-modal.is-closing .ad-modal__panel {
+  transform: translateY(-103%);
+}
+.ad-modal__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 18px 0;
+}
+.ad-modal__label {
+  font-size: 11px;
+  letter-spacing: .22em;
+  color: var(--ink-3, #a87a8e);
+  border: 1px solid var(--line, #f3cdd9);
+  border-radius: 999px;
+  padding: 2px 12px;
+}
+.ad-modal__close {
+  appearance: none;
+  border: 1px solid var(--line-strong, #e8a9bf);
+  background: var(--accent-soft, #fce4ee);
+  color: var(--accent-deep, #a62654);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+.ad-modal__close:hover,
+.ad-modal__close:focus-visible {
+  background: var(--accent, #c93a6e);
+  color: var(--accent-ink, #ffffff);
+  outline: none;
+}
+.ad-modal__body {
+  flex: 1;
+  margin: 12px 18px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-2, #fdf0f4);
+  border: 1px dashed var(--line-strong, #e8a9bf);
+  border-radius: var(--radius, 14px);
+  overflow: hidden;
+}
+.ad-modal__placeholder {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-3, #a87a8e);
+  letter-spacing: .08em;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ad-modal__backdrop,
+  .ad-modal__panel {
+    transition: none;
+  }
+}

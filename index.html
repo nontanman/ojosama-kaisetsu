@@ -258,6 +258,7 @@ a.word-card:hover { border-color: var(--accent); box-shadow: var(--shadow); }
 a.related-card:hover { border-color: var(--accent); }
 .back-btn { text-decoration: none; display: inline-flex; align-items: center; }
 </style>
+<link rel="stylesheet" href="/ad.css">
 </head>
 <body>
 <header class="masthead">
@@ -293,6 +294,8 @@ a.related-card:hover { border-color: var(--accent); }
       <div class="ratio-labels"><span>旬の言葉 <b>2割</b></span><span>長く使える言葉 <b>8割</b></span></div>
     </div>
   </section>
+  <aside class="ad-slot ad-slot--top" data-ad-slot="top" aria-label="広告"><p class="ad-slot__label">広告</p><div class="ad-slot__body"><!-- 広告コード（AdSense等）はこの枠内に配置します --><p class="ad-slot__placeholder">広告掲載予定地ですわ</p></div></aside>
+  
 
   <section class="block">
     <div class="sec-head"><h2>注目のご解説</h2><div class="sec-rule"></div><p>まずはこちらからどうぞ</p></div>
@@ -377,6 +380,7 @@ a.related-card:hover { border-color: var(--accent); }
     <p class="empty-note" id="emptyNote">あら、その言葉はまだサロンにございませんわ。別の言葉でお試しくださいませ。</p>
   </section>
 
+  <aside class="ad-slot ad-slot--mid" data-ad-slot="mid" aria-label="広告"><p class="ad-slot__label">広告</p><div class="ad-slot__body"><!-- 広告コード（AdSense等）はこの枠内に配置します --><p class="ad-slot__placeholder">広告掲載予定地ですわ</p></div></aside>
   <section class="block" id="ryugi">
     <div class="sec-head"><h2>当サロンの流儀</h2><div class="sec-rule"></div><p>解説の進め方ですわ</p></div>
     <div class="type-flow">
@@ -386,7 +390,8 @@ a.related-card:hover { border-color: var(--accent); }
       <div class="type-step"><span class="num"></span><h3>言葉ごとに単独で</h3><p>各ページは単独で完結いたしますわ。検索から直接お越しの方も、その1ページで完結ですの。</p></div>
     </div>
   </section>
-</main>
+<aside class="ad-slot ad-slot--bottom" data-ad-slot="bottom" aria-label="広告"><p class="ad-slot__label">広告</p><div class="ad-slot__body"><!-- 広告コード（AdSense等）はこの枠内に配置します --><p class="ad-slot__placeholder">広告掲載予定地ですわ</p></div></aside>
+  </main>
 <footer>
   <div class="wrap">
     <div class="cols">
@@ -428,5 +433,6 @@ document.querySelectorAll('.chip').forEach(function(ch) {
   });
 });
 </script>
+<script src="/ad.js" defer></script>
 </body>
 </html>
