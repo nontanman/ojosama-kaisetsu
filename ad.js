@@ -85,8 +85,8 @@ var AD_CONFIG = {
     }, AD_CONFIG.modalDelayMs);
   }
   function initAdPlaceholders() {
-    if (!AD_CONFIG.showPlaceholders) {
-      document.documentElement.classList.add("ad-placeholders-hidden");
+    if (AD_CONFIG.showPlaceholders) {
+      document.documentElement.classList.add("ad-placeholders-shown");
     }
   }
   initAdPlaceholders();

@@ -7,17 +7,19 @@
    ============================================================ */
 
 /* ---------- 広告予約枠（プレースホルダ） ---------- */
-/* プレースホルダ非表示モード:
-   ad.js の AD_CONFIG.showPlaceholders が false の間、<html> に
-   .ad-placeholders-hidden が付与され、予約枠の見た目（枠・ラベル・高さ）だけを
-   非表示にします。スロット要素はDOMに残るため、フラグを true に戻せば
-   そのまま従来どおり表示されます。 */
-.ad-placeholders-hidden .ad-slot {
-  display: none;
-}
+/* プレースホルダは「デフォルト非表示」が原則です:
+   .ad-slot はこのCSSだけで（JavaScriptが一切動かなくても）非表示になります。
+   表示してよいのは、ad.js の AD_CONFIG.showPlaceholders が true の場合のみで、
+   そのとき ad.js が <html> に .ad-placeholders-shown を付与し、
+   直後のルールで表示に戻ります。スロット要素はDOMに残るため、
+   フラグを true に戻せばそのまま従来どおり表示されます。 */
 .ad-slot {
+  display: none;
   margin: 28px auto;
   max-width: 100%;
+}
+.ad-placeholders-shown .ad-slot {
+  display: block;
 }
 .ad-slot__label {
   margin: 0 0 6px;
