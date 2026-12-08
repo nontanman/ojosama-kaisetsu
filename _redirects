@@ -1,13 +1,59 @@
-/aokippu.html /aokippu 301
-/enendo.html /enendo 301
-/frenemy.html /frenemy 301
-/hatenkou.html /hatenkou 301
-/kakushinhan.html /kakushinhan 301
-/kokushobi.html /kokushobi 301
-/kosoku.html /kosoku 301
-/nitsumaru.html /nitsumaru 301
-/physical-ai.html /physical-ai 301
-/shikii-ga-takai.html /shikii-ga-takai 301
-/yabusaka-dehanai.html /yabusaka-dehanai 301
-/yakubusoku.html /yakubusoku 301
-/index.html / 301
+# --- 新URLの .html 付きを拡張子なしへ統一 (301) ---
+/ojousama/kaisetsu/aokippu.html /ojousama/kaisetsu/aokippu 301
+/ojousama/kaisetsu/enendo.html /ojousama/kaisetsu/enendo 301
+/ojousama/kaisetsu/frenemy.html /ojousama/kaisetsu/frenemy 301
+/ojousama/kaisetsu/hatenkou.html /ojousama/kaisetsu/hatenkou 301
+/ojousama/kaisetsu/kakushinhan.html /ojousama/kaisetsu/kakushinhan 301
+/ojousama/kaisetsu/kokushobi.html /ojousama/kaisetsu/kokushobi 301
+/ojousama/kaisetsu/kosoku.html /ojousama/kaisetsu/kosoku 301
+/ojousama/kaisetsu/nitsumaru.html /ojousama/kaisetsu/nitsumaru 301
+/ojousama/kaisetsu/physical-ai.html /ojousama/kaisetsu/physical-ai 301
+/ojousama/kaisetsu/shikii-ga-takai.html /ojousama/kaisetsu/shikii-ga-takai 301
+/ojousama/kaisetsu/yabusaka-dehanai.html /ojousama/kaisetsu/yabusaka-dehanai 301
+/ojousama/kaisetsu/yakubusoku.html /ojousama/kaisetsu/yakubusoku 301
+
+# --- 新URL（拡張子なし）を実ファイルへリライト (200) ---
+/ojousama/kaisetsu /top.html 200
+/ojousama/kaisetsu/ /top.html 200
+/ojousama/kaisetsu/aokippu /aokippu.html 200
+/ojousama/kaisetsu/enendo /enendo.html 200
+/ojousama/kaisetsu/frenemy /frenemy.html 200
+/ojousama/kaisetsu/hatenkou /hatenkou.html 200
+/ojousama/kaisetsu/kakushinhan /kakushinhan.html 200
+/ojousama/kaisetsu/kokushobi /kokushobi.html 200
+/ojousama/kaisetsu/kosoku /kosoku.html 200
+/ojousama/kaisetsu/nitsumaru /nitsumaru.html 200
+/ojousama/kaisetsu/physical-ai /physical-ai.html 200
+/ojousama/kaisetsu/shikii-ga-takai /shikii-ga-takai.html 200
+/ojousama/kaisetsu/yabusaka-dehanai /yabusaka-dehanai.html 200
+/ojousama/kaisetsu/yakubusoku /yakubusoku.html 200
+
+# --- 旧URLから新URLへ (301) ---
+/aokippu /ojousama/kaisetsu/aokippu 301
+/aokippu.html /ojousama/kaisetsu/aokippu 301
+/enendo /ojousama/kaisetsu/enendo 301
+/enendo.html /ojousama/kaisetsu/enendo 301
+/frenemy /ojousama/kaisetsu/frenemy 301
+/frenemy.html /ojousama/kaisetsu/frenemy 301
+/hatenkou /ojousama/kaisetsu/hatenkou 301
+/hatenkou.html /ojousama/kaisetsu/hatenkou 301
+/kakushinhan /ojousama/kaisetsu/kakushinhan 301
+/kakushinhan.html /ojousama/kaisetsu/kakushinhan 301
+/kokushobi /ojousama/kaisetsu/kokushobi 301
+/kokushobi.html /ojousama/kaisetsu/kokushobi 301
+/kosoku /ojousama/kaisetsu/kosoku 301
+/kosoku.html /ojousama/kaisetsu/kosoku 301
+/nitsumaru /ojousama/kaisetsu/nitsumaru 301
+/nitsumaru.html /ojousama/kaisetsu/nitsumaru 301
+/physical-ai /ojousama/kaisetsu/physical-ai 301
+/physical-ai.html /ojousama/kaisetsu/physical-ai 301
+/shikii-ga-takai /ojousama/kaisetsu/shikii-ga-takai 301
+/shikii-ga-takai.html /ojousama/kaisetsu/shikii-ga-takai 301
+/yabusaka-dehanai /ojousama/kaisetsu/yabusaka-dehanai 301
+/yabusaka-dehanai.html /ojousama/kaisetsu/yabusaka-dehanai 301
+/yakubusoku /ojousama/kaisetsu/yakubusoku 301
+/yakubusoku.html /ojousama/kaisetsu/yakubusoku 301
+
+# --- 実ファイル名・旧トップへの直接アクセスを正式URLへ (301) ---
+/top.html /ojousama/kaisetsu 301
+/index.html /ojousama/kaisetsu 301
