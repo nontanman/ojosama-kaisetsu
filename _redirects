@@ -14,6 +14,7 @@
 /ojousama/kaisetsu/shikii-ga-takai /shikii-ga-takai 200
 /ojousama/kaisetsu/yabusaka-dehanai /yabusaka-dehanai 200
 /ojousama/kaisetsu/yakubusoku /yakubusoku 200
+/ojousama/kaisetsu/ozanari-naozari /ozanari-naozari 200
 
 # --- 旧URL（拡張子なし）から新URLへ (301) ---
 # .html 付きURLは Pages 組み込みの正規化（.html → 拡張子なし）で処理され、続けてこの301が適用される想定
@@ -29,3 +30,8 @@
 /shikii-ga-takai /ojousama/kaisetsu/shikii-ga-takai 301
 /yabusaka-dehanai /ojousama/kaisetsu/yabusaka-dehanai 301
 /yakubusoku /ojousama/kaisetsu/yakubusoku 301
+/ozanari-naozari /ojousama/kaisetsu/ozanari-naozari 301
+
+# --- プライバシーポリシー ---
+/ojousama/kaisetsu/privacy.html /ojousama/kaisetsu/privacy 301
+/ojousama/kaisetsu/privacy /privacy 200
