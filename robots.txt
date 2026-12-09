@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nontanman.com/sitemap.xml
