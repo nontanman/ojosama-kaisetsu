@@ -15,6 +15,14 @@
 /ojousama/kaisetsu/yabusaka-dehanai /yabusaka-dehanai 200
 /ojousama/kaisetsu/yakubusoku /yakubusoku 200
 /ojousama/kaisetsu/ozanari-naozari /ozanari-naozari 200
+/ojousama/kaisetsu/sawari /sawari 200
+/ojousama/kaisetsu/nashikuzushi /nashikuzushi 200
+/ojousama/kaisetsu/kigaokenai /kigaokenai 200
+/ojousama/kaisetsu/tarikihongan /tarikihongan 200
+/ojousama/kaisetsu/nasake /nasake 200
+/ojousama/kaisetsu/shiodoki /shiodoki 200
+/ojousama/kaisetsu/shissho /shissho 200
+/ojousama/kaisetsu/about /about 200
 
 # --- 旧URL（拡張子なし）から新URLへ (301) ---
 # .html 付きURLは Pages 組み込みの正規化（.html → 拡張子なし）で処理され、続けてこの301が適用される想定
@@ -31,6 +39,16 @@
 /yabusaka-dehanai /ojousama/kaisetsu/yabusaka-dehanai 301
 /yakubusoku /ojousama/kaisetsu/yakubusoku 301
 /ozanari-naozari /ojousama/kaisetsu/ozanari-naozari 301
+/sawari /ojousama/kaisetsu/sawari 301
+/nashikuzushi /ojousama/kaisetsu/nashikuzushi 301
+/kigaokenai /ojousama/kaisetsu/kigaokenai 301
+/tarikihongan /ojousama/kaisetsu/tarikihongan 301
+/nasake /ojousama/kaisetsu/nasake 301
+/shiodoki /ojousama/kaisetsu/shiodoki 301
+/shissho /ojousama/kaisetsu/shissho 301
+
+# --- このサロンについて ---
+/ojousama/kaisetsu/about.html /ojousama/kaisetsu/about 301
 
 # --- プライバシーポリシー ---
 /ojousama/kaisetsu/privacy.html /ojousama/kaisetsu/privacy 301
