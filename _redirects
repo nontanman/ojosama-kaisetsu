@@ -22,6 +22,12 @@
 /ojousama/kaisetsu/nasake /nasake 200
 /ojousama/kaisetsu/shiodoki /shiodoki 200
 /ojousama/kaisetsu/shissho /shissho 200
+/ojousama/kaisetsu/dopagaki /dopagaki 200
+/ojousama/kaisetsu/ai-bouso /ai-bouso 200
+/ojousama/kaisetsu/hinoeuma /hinoeuma 200
+/ojousama/kaisetsu/koharubiyori /koharubiyori 200
+/ojousama/kaisetsu/omomuroni /omomuroni 200
+/ojousama/kaisetsu/amemoyou /amemoyou 200
 /ojousama/kaisetsu/about /about 200
 
 # --- 旧URL（拡張子なし）から新URLへ (301) ---
@@ -46,6 +52,12 @@
 /nasake /ojousama/kaisetsu/nasake 301
 /shiodoki /ojousama/kaisetsu/shiodoki 301
 /shissho /ojousama/kaisetsu/shissho 301
+/dopagaki /ojousama/kaisetsu/dopagaki 301
+/ai-bouso /ojousama/kaisetsu/ai-bouso 301
+/hinoeuma /ojousama/kaisetsu/hinoeuma 301
+/koharubiyori /ojousama/kaisetsu/koharubiyori 301
+/omomuroni /ojousama/kaisetsu/omomuroni 301
+/amemoyou /ojousama/kaisetsu/amemoyou 301
 
 # --- このサロンについて ---
 /ojousama/kaisetsu/about.html /ojousama/kaisetsu/about 301
