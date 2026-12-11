@@ -28,6 +28,12 @@
 /ojousama/kaisetsu/koharubiyori /koharubiyori 200
 /ojousama/kaisetsu/omomuroni /omomuroni 200
 /ojousama/kaisetsu/amemoyou /amemoyou 200
+/ojousama/kaisetsu/rare-earth /rare-earth 200
+/ojousama/kaisetsu/omodarui /omodarui 200
+/ojousama/kaisetsu/kyuuto /kyuuto 200
+/ojousama/kaisetsu/geki-wo-tobasu /geki-wo-tobasu 200
+/ojousama/kaisetsu/yaora /yaora 200
+/ojousama/kaisetsu/kinsen /kinsen 200
 /ojousama/kaisetsu/about /about 200
 
 # --- 旧URL（拡張子なし）から新URLへ (301) ---
@@ -58,6 +64,12 @@
 /koharubiyori /ojousama/kaisetsu/koharubiyori 301
 /omomuroni /ojousama/kaisetsu/omomuroni 301
 /amemoyou /ojousama/kaisetsu/amemoyou 301
+/rare-earth /ojousama/kaisetsu/rare-earth 301
+/omodarui /ojousama/kaisetsu/omodarui 301
+/kyuuto /ojousama/kaisetsu/kyuuto 301
+/geki-wo-tobasu /ojousama/kaisetsu/geki-wo-tobasu 301
+/yaora /ojousama/kaisetsu/yaora 301
+/kinsen /ojousama/kaisetsu/kinsen 301
 
 # --- このサロンについて ---
 /ojousama/kaisetsu/about.html /ojousama/kaisetsu/about 301
