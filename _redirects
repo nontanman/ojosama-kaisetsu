@@ -34,6 +34,12 @@
 /ojousama/kaisetsu/geki-wo-tobasu /geki-wo-tobasu 200
 /ojousama/kaisetsu/yaora /yaora 200
 /ojousama/kaisetsu/kinsen /kinsen 200
+/ojousama/kaisetsu/sumaho-noujou /sumaho-noujou 200
+/ojousama/kaisetsu/koe-no-kenri /koe-no-kenri 200
+/ojousama/kaisetsu/guilty /guilty 200
+/ojousama/kaisetsu/suzushii-kao /suzushii-kao 200
+/ojousama/kaisetsu/ugatta-mikata /ugatta-mikata 200
+/ojousama/kaisetsu/ukiashidatsu /ukiashidatsu 200
 /ojousama/kaisetsu/about /about 200
 
 # --- 旧URL（拡張子なし）から新URLへ (301) ---
@@ -70,6 +76,18 @@
 /geki-wo-tobasu /ojousama/kaisetsu/geki-wo-tobasu 301
 /yaora /ojousama/kaisetsu/yaora 301
 /kinsen /ojousama/kaisetsu/kinsen 301
+
+/sumaho-noujou /ojousama/kaisetsu/sumaho-noujou 301
+
+/koe-no-kenri /ojousama/kaisetsu/koe-no-kenri 301
+
+/guilty /ojousama/kaisetsu/guilty 301
+
+/suzushii-kao /ojousama/kaisetsu/suzushii-kao 301
+
+/ugatta-mikata /ojousama/kaisetsu/ugatta-mikata 301
+
+/ukiashidatsu /ojousama/kaisetsu/ukiashidatsu 301
 
 # --- このサロンについて ---
 /ojousama/kaisetsu/about.html /ojousama/kaisetsu/about 301
