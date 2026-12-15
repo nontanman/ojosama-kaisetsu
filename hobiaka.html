@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ホビ垢とは？「趣味用のアカウント」——垢は汚れではございません、アカウントの当て字ですわ｜お嬢様が解説しますわ</title>
+<meta name="description" content="「ホビ垢」はSNSで運用する趣味用のアカウントですわ。リサートの2026年12月調査では、2026年の新語・流行語大賞ノミネート30語の一つとして扱われ、認知率は8％でしたの。「垢」がアカウントの当て字であること、本垢・裏垢・推し垢・オタ垢との違いまで出典つきで解説いたしますわ。">
+<link rel="canonical" href="https://nontanman.com/ojousama/kaisetsu/hobiaka">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>:root {
+        --font-display: "Shippori Mincho", "Noto Serif JP", "Hiragino Mincho ProN", serif;
+        --font-body: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+        --bg: #fffafc;
+        --bg-soft: #fff0f5;
+        --surface: #ffffff;
+        --surface-2: #fdf0f4;
+        --ink: #3d2230;
+        --ink-2: #6b4356;
+        --ink-3: #a87a8e;
+        --line: #f3cdd9;
+        --line-strong: #e8a9bf;
+        --accent: #c93a6e;
+        --accent-deep: #a62654;
+        --accent-ink: #ffffff;
+        --accent-soft: #fce4ee;
+        --sub: #b78a2e;
+        --sub-soft: #fdf3d7;
+        --gold: #c9a227;
+        --radius: 14px;
+        --radius-lg: 20px;
+        --wrap: 1060px;
+        --article-wrap: 720px;
+        --shadow: 0 2px 6px rgba(201,58,110,.06), 0 12px 32px -12px rgba(201,58,110,.22);
+        --lace: radial-gradient(circle at 6px 6px, var(--line) 2.2px, transparent 2.6px);
+      }
+                  @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #1e1218; --bg-soft:#2a1822; --surface: #2b1a23; --surface-2: #3a2330;
+          --ink: #fbeef3; --ink-2: #e3bccc; --ink-3: #b98aa0;
+          --line: #5a3448; --line-strong:#7a4a63; --accent-soft: #4a2436; --sub-soft: #3d3220;
+          --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+        }
+                      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+      body {
+        margin: 0; color: var(--ink);
+        background:
+          radial-gradient(900px 420px at 85% -80px, var(--bg-soft), transparent 65%),
+          radial-gradient(700px 380px at -120px 220px, var(--accent-soft), transparent 60%),
+          var(--bg);
+        font-family: var(--font-body); font-size: 16px; line-height: 1.8;
+        -webkit-font-smoothing: antialiased;
+      }
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+      button { font-family: inherit; cursor: pointer; }
+      a { color: var(--accent); }
+      img { max-width: 100%; display: block; }
+      .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 20px; }
+      h1, h2, h3 { font-family: var(--font-display); line-height: 1.45; }
+
+      /* マストヘッド */
+      .masthead {
+        position: sticky; top: 0; z-index: 40;
+        background: color-mix(in srgb, var(--bg) 90%, transparent);
+        backdrop-filter: blur(12px); border-bottom: 1px solid var(--line);
+      }
+      .masthead::after{ content:""; display:block; height:6px; background-image: var(--lace); background-size: 14px 6px; opacity:.7; }
+      .masthead-in { display: flex; align-items: center; gap: 16px; padding-top: 10px; padding-bottom: 10px; flex-wrap: wrap; }
+      .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); min-height: 44px; }
+      .brand-mark {
+        width: 44px; height: 44px; border-radius: 50%; flex: none;
+        background: linear-gradient(145deg, var(--accent), var(--accent-deep)); color: #fff;
+        display: grid; place-items: center; border: 2px solid #fff; outline: 1px solid var(--line-strong);
+        font-family: var(--font-display); font-weight: 800; font-size: 20px; box-shadow: var(--shadow);
+      }
+      .brand-name { font-family: var(--font-display); font-weight: 800; font-size: clamp(17px,2.6vw,22px); letter-spacing: .04em; line-height: 1.15; }
+      .brand-sub { font-size: 10.5px; color: var(--ink-3); letter-spacing: .14em; line-height: 1.2; }
+      .mast-nav { display: flex; gap: 4px; margin-left: auto; flex-wrap: wrap; }
+      .mast-nav a, .mast-nav button {
+        color: var(--ink-2); text-decoration: none; font-size: 14px; font-weight: 500;
+        padding: 8px 12px; border-radius: 999px; border: 0; background: none; min-height: 40px;
+        display: inline-flex; align-items: center;
+      }
+      .mast-nav a:hover, .mast-nav button:hover { background: var(--accent-soft); color: var(--accent-deep); }
+                              .sw-sakura { background: #f48fb1; } .sw-rose { background: #e91e63; } 
+      /* ヒーロー */
+      .hero { padding: 48px 0 8px; text-align: left; position: relative; }
+      .hero-orn { color: var(--accent); letter-spacing: .5em; font-size: 13px; margin-bottom: 10px; }
+      .hero-lede { font-size: clamp(15px, 2.4vw, 17px); color: var(--ink-2); max-width: 640px; margin: 0 0 8px; }
+      .hero h1 { font-size: clamp(30px, 5.6vw, 48px); font-weight: 800; margin: 0 0 14px; letter-spacing: .02em; }
+      .hero h1 .accent-word { color: var(--accent); }
+      .hero-card{
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg);
+        padding: 18px 20px; max-width: 640px; box-shadow: var(--shadow); position: relative; overflow: hidden;
+      }
+      .hero-card::before{ content:"ご挨拶"; position:absolute; top:12px; right:16px; font-size:11px; letter-spacing:.2em; color:var(--accent); font-weight:700; border:1px solid var(--line); padding:2px 8px; border-radius:999px; background: var(--surface-2);}
+      .hero-card p{ margin:0; font-size:14.5px; color: var(--ink-2); line-height:1.9; }
+      .search-box {
+        display: flex; align-items: center; gap: 10px; background: var(--surface);
+        border: 1.5px solid var(--line-strong); border-radius: 999px; padding: 6px 8px 6px 20px;
+        box-shadow: var(--shadow); max-width: 640px; margin-top: 22px;
+      }
+      .search-box svg { flex: none; color: var(--accent); }
+      .search-box input { flex: 1; border: 0; outline: 0; background: none; font: inherit; font-size: 16px; color: var(--ink); min-width: 0; }
+      .search-box input::placeholder { color: var(--ink-3); }
+      .search-hint { font-size: 12.5px; color: var(--ink-3); margin: 10px 4px 0; }
+      .search-hint button { border: 0; background: none; color: var(--accent); font-size: 12.5px; padding: 4px 6px; min-height: 32px; font-weight: 700; }
+      .ratio { margin: 30px 0 4px; max-width: 640px; }
+      .ratio-track { display: flex; height: 12px; border-radius: 999px; overflow: hidden; border: 1px solid var(--line); background: var(--surface); }
+      .ratio-trend { background: var(--gold); flex: 0 0 20%; }
+      .ratio-ever { background: var(--accent); flex: 1; }
+      .ratio-labels { display: flex; justify-content: space-between; font-size: 12.5px; color: var(--ink-2); margin-top: 7px; gap: 12px; flex-wrap: wrap; }
+      .ratio-labels b { color: var(--ink); }
+
+      section.block { padding: 42px 0 6px; }
+      .sec-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 18px; flex-wrap: wrap; }
+      .sec-head h2 { font-size: clamp(21px, 3.4vw, 27px); margin: 0; font-weight: 800; }
+      .sec-head h2::before{ content:"♡ "; color: var(--accent); font-size:.85em; }
+      .sec-head p { margin: 0; color: var(--ink-2); font-size: 14px; }
+      .sec-rule { flex: 1; height: 1px; background: var(--line); min-width: 40px; align-self: center; }
+
+      .feature {
+        display: grid; grid-template-columns: 1.05fr 1fr; background: var(--surface);
+        border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow);
+      }
+      .feature-img { min-height: 280px; }
+      .feature-img img { width: 100%; height: 100%; object-fit: cover; }
+      .feature-body { padding: 28px 30px; display: flex; flex-direction: column; gap: 12px; }
+      .tags { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+      .tag { font-size: 12px; font-weight: 700; letter-spacing: .05em; padding: 3px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-deep); }
+      .tag.hot { background: var(--accent); color: #fff; }
+      .tag.plain { background: var(--surface-2); color: var(--ink-2); }
+      .feature-body h3 { font-size: clamp(23px, 3.6vw, 31px); margin: 2px 0 0; font-weight: 800; }
+      .feature-body p { margin: 0; color: var(--ink-2); font-size: 15px; }
+      .conclusion-mini { border: 1px dashed var(--line-strong); background: var(--surface-2); padding: 13px 16px; border-radius: var(--radius); font-size: 14.5px; }
+      .conclusion-mini b { color: var(--accent); }
+      .btn {
+        display: inline-flex; align-items: center; gap: 8px; align-self: flex-start;
+        background: linear-gradient(135deg, var(--accent), var(--accent-deep)); color: var(--accent-ink); border: 0; border-radius: 999px;
+        padding: 11px 22px; font-size: 15px; font-weight: 700; min-height: 46px; text-decoration: none; box-shadow: 0 8px 18px -8px var(--accent);
+      }
+      .btn:hover { filter: brightness(1.08); }
+      .meta-line { font-size: 12.5px; color: var(--ink-3); display: flex; gap: 14px; flex-wrap: wrap; }
+
+      .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+      .chip { border: 1.5px solid var(--line); background: var(--surface); color: var(--ink-2); border-radius: 999px; padding: 8px 16px; font-size: 14px; font-weight: 500; min-height: 40px; }
+      .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+      .word-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+      .word-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 20px; display: flex; flex-direction: column; gap: 8px; text-align: left; width: 100%; font: inherit; color: inherit; }
+      button.word-card { cursor: pointer; }
+      button.word-card:hover { border-color: var(--accent); box-shadow: var(--shadow); }
+      .word-card .w { font-family: var(--font-display); font-size: 22px; font-weight: 800; line-height: 1.3; }
+      .word-card .reading { font-size: 12px; color: var(--ink-3); letter-spacing: .1em; }
+      .word-card p { margin: 0; font-size: 13.5px; color: var(--ink-2); line-height: 1.7; }
+      .word-card .foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+      .misuse { font-size: 12px; color: var(--ink-3); }
+      .misuse b { color: var(--accent); font-size: 16px; font-family: var(--font-display); }
+      .status { font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: var(--surface-2); color: var(--ink-2); white-space: nowrap; }
+      .status.live { background: var(--accent-soft); color: var(--accent-deep); }
+      .empty-note { color: var(--ink-3); font-size: 14px; padding: 18px 4px; display: none; }
+
+      .type-flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; counter-reset: step; }
+      .type-step { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 18px; }
+      .type-step .num { counter-increment: step; font-family: var(--font-display); font-weight: 800; font-size: 13px; color: #fff; background: var(--accent); width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; margin-bottom: 10px; }
+      .type-step .num::before { content: counter(step); }
+      .type-step h3 { font-size: 16.5px; margin: 0 0 6px; }
+      .type-step p { margin: 0; font-size: 13.5px; color: var(--ink-2); line-height: 1.7; }
+
+      footer { margin-top: 64px; border-top: 1px solid var(--line); padding: 30px 0 46px; background: var(--surface); }
+      footer .cols { display: flex; gap: 34px; flex-wrap: wrap; justify-content: space-between; }
+      footer p { font-size: 13px; color: var(--ink-2); margin: 0; max-width: 540px; }
+      footer .fine { font-size: 12px; color: var(--ink-3); margin-top: 16px; }
+
+      
+      
+      
+      .progress { position: fixed; top: 0; left: 0; height: 3px; background: var(--accent); width: 0; z-index: 60; display: none; }
+      .progress.on { display: block; }
+      .article-wrap { max-width: var(--article-wrap); margin: 0 auto; padding: 0 20px; }
+      .back-row { padding: 20px 0 0; }
+      .back-btn { border: 1.5px solid var(--line); background: var(--surface); color: var(--ink-2); border-radius: 999px; padding: 8px 18px; font-size: 14px; font-weight: 500; min-height: 42px; }
+      .back-btn:hover { border-color: var(--accent); color: var(--accent); }
+      .pr-note { margin: 22px 0 0; font-size: 12px; color: var(--ink-3); border: 1px dashed var(--line); border-radius: var(--radius); padding: 8px 14px; background: var(--surface); }
+      .article-head { padding: 26px 0 8px; }
+      .article-head h1 { font-size: clamp(27px, 5.4vw, 40px); font-weight: 900; margin: 12px 0 14px; }
+      .article-head .lede { font-size: 16.5px; color: var(--ink-2); margin: 0; line-height: 1.9; }
+      .article-hero { margin: 24px 0 6px; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--line); }
+      .article-hero img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+      .article-hero figcaption { font-size: 12px; color: var(--ink-3); padding: 8px 14px; background: var(--surface); margin: 0; }
+      .conclusion-box { background: var(--accent-soft); border: 1.5px solid var(--accent); border-radius: var(--radius-lg); padding: 20px 22px; margin: 26px 0; position: relative; }
+      .conclusion-box::after{ content:"♡"; position:absolute; top:12px; right:16px; color: var(--accent); }
+      .conclusion-box .cb-label { font-size: 12px; font-weight: 900; letter-spacing: .18em; color: var(--accent); margin-bottom: 6px; }
+      .conclusion-box p { margin: 0; font-size: 16.5px; font-weight: 500; line-height: 1.9; }
+      .ad-slot { border: 1.5px dashed var(--line); border-radius: var(--radius); background: var(--surface-2); color: var(--ink-3); text-align: center; padding: 20px 14px; margin: 30px 0; font-size: 12.5px; }
+      .ad-slot .ad-label { font-size: 10.5px; letter-spacing: .3em; display: block; margin-bottom: 4px; }
+      .toc { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 18px 22px; margin: 26px 0; }
+      .toc h2 { font-size: 14px; letter-spacing: .14em; margin: 0 0 10px; font-family: var(--font-body); font-weight: 900; }
+      .toc ol { margin: 0; padding-left: 22px; }
+      .toc li { margin: 5px 0; font-size: 14.5px; }
+      .toc a { color: var(--ink-2); text-decoration: none; display: inline-block; padding: 3px 0; }
+      .toc a:hover { color: var(--accent); text-decoration: underline; }
+      .article-body h2 { font-size: clamp(21px, 4vw, 26px); font-weight: 800; margin: 44px 0 14px; padding-bottom: 9px; border-bottom: 2px solid var(--accent); scroll-margin-top: 90px; }
+      .article-body p { margin: 0 0 16px; font-size: 16px; line-height: 1.95; overflow-wrap: break-word; }
+      .article-body li { overflow-wrap: break-word; }
+      blockquote.def { margin: 18px 0; padding: 16px 20px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 0 var(--radius) var(--radius) 0; font-size: 15.5px; line-height:1.9; }
+      blockquote.def .src { font-size: 12.5px; color: var(--ink-3); margin-top: 8px; }
+      .note-box { background: var(--accent-soft); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 18px 20px; margin: 22px 0; font-size: 14.5px; line-height:1.9; }
+      .note-box b { color: var(--accent-deep); }
+      .timeline { list-style: none; margin: 20px 0; padding: 0; }
+      .timeline li { display: grid; grid-template-columns: 86px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+      .timeline li:last-child { border-bottom: 0; }
+      .timeline .year { font-family: var(--font-display); font-weight: 800; font-size: clamp(15px, 4.6vw, 19px); color: var(--accent); }
+      .timeline p { margin: 0; font-size: 15px; line-height: 1.85; }
+      .check-list { list-style: none; margin: 18px 0; padding: 0; display: grid; gap: 9px; }
+      .check-list li { background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--radius); padding: 13px 16px 13px 46px; position: relative; font-size: 15px; cursor: pointer; min-height: 48px; display: flex; align-items: center; line-height:1.7; }
+      .check-list li::before { content: ""; position: absolute; left: 15px; top: 50%; transform: translateY(-50%); width: 19px; height: 19px; border-radius: 50%; border: 2px solid var(--ink-3); background: var(--surface); }
+      .check-list li.on { border-color: var(--accent); background: var(--accent-soft); }
+      .check-list li.on::before { background: var(--accent); border-color: var(--accent); }
+      .check-list li.on::after { content: "✓"; position: absolute; left: 19px; top: 50%; transform: translateY(-54%); color: #fff; font-size: 13px; font-weight: 900; }
+      .check-result { font-size: 14.5px; background: var(--surface-2); border-radius: var(--radius); padding: 13px 17px; margin: 6px 0 18px; line-height:1.8; }
+      .check-result b { color: var(--accent); font-size: 18px; font-family: var(--font-display); }
+      .cmp { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 14.5px; background: var(--surface); }
+      .cmp caption { text-align: left; font-size: 13px; color: var(--ink-3); padding-bottom: 8px; }
+      .cmp th, .cmp td { border: 1px solid var(--line); padding: 11px 13px; text-align: left; vertical-align: top; line-height: 1.7; overflow-wrap: break-word; }
+      .cmp thead th { background: var(--accent); color: #fff; font-weight: 700; }
+      .cmp tbody th { background: var(--surface-2); font-family: var(--font-display); width: 30%; }
+      .steps { list-style: none; margin: 18px 0; padding: 0; display: grid; gap: 10px; counter-reset: st; }
+      .steps li { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 15px 18px 15px 58px; position: relative; font-size: 15px; line-height: 1.8; }
+      .steps li::before { counter-increment: st; content: counter(st); position: absolute; left: 16px; top: 14px; width: 27px; height: 27px; border-radius: 50%; background: var(--accent); color: #fff; font-family: var(--font-display); font-weight: 800; font-size: 14px; display: grid; place-items: center; }
+      .steps b { display: block; font-size: 15.5px; margin-bottom: 2px; }
+      .sources { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 20px 24px; margin: 40px 0 8px; }
+      .sources h2 { font-size: 15px; font-family: var(--font-body); font-weight: 900; letter-spacing: .1em; margin: 0 0 10px; border: 0; padding: 0; }
+      .sources ul { margin: 0; padding-left: 20px; font-size: 13.5px; color: var(--ink-2); }
+      .sources li { margin: 6px 0; line-height: 1.7; word-break: break-all; }
+      .related { margin: 36px 0 6px; }
+      .related h2 { font-size: 18px; margin: 0 0 13px; }
+      .related-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+      .related-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 16px 18px; text-decoration: none; color: var(--ink); display: block; text-align: left; font: inherit; width: 100%; }
+      button.related-card { cursor: pointer; }
+      button.related-card:hover { border-color: var(--accent); }
+      .related-card .rw { font-family: var(--font-display); font-weight: 800; font-size: 18px; }
+      .related-card p { margin: 5px 0 0; font-size: 13px; color: var(--ink-2); line-height: 1.65; }
+      @media (max-width: 760px) {
+        .masthead-in { gap: 8px 12px; padding-top: 8px; padding-bottom: 8px; }
+        .brand-mark { width: 36px; height: 36px; font-size: 17px; }
+        .brand-sub { display: none; }
+                                .mast-nav a, .mast-nav button { padding: 6px 9px; font-size: 13.5px; min-height: 38px; }
+        .feature { grid-template-columns: 1fr; }
+        .feature-img { min-height: 0; aspect-ratio: 3 / 2; }
+        .feature-body { padding: 22px; }
+        .timeline li { grid-template-columns: 76px 1fr; gap: 12px; }
+        .mast-nav { margin-left: 0; }
+        .cmp th, .cmp td { padding: 9px 10px; font-size: 13.5px; }
+      }
+a.word-card { text-decoration: none; cursor: pointer; }
+a.word-card:hover { border-color: var(--accent); box-shadow: var(--shadow); }
+a.related-card:hover { border-color: var(--accent); }
+.back-btn { text-decoration: none; display: inline-flex; align-items: center; }
+</style>
+<link rel="stylesheet" href="/ad.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="brand" href="/ojousama/kaisetsu">
+      <span class="brand-mark">嬢</span>
+      <span><span class="brand-name">お嬢様が解説しますわ</span><br><span class="brand-sub">OJOSAMA GA KAISETSU SHIMASUWA</span></span>
+    </a>
+    <nav class="mast-nav">
+      <a href="/ojousama/kaisetsu#salon">言葉のサロン</a>
+      <a href="/ojousama/kaisetsu#ryugi">当サロンの流儀</a>
+      <a href="/ojousama/kaisetsu/about">このサロンについて</a>
+    </nav>
+  </div>
+</header>
+<main class="article-wrap">
+  <div class="back-row"><a class="back-btn" href="/ojousama/kaisetsu#salon">← 言葉のサロンへ戻る</a></div>
+  <p class="pr-note">本ページはプロモーションを含みます（※広告掲載を開始する際に表示いたしますわ）</p>
+  <div class="article-head">
+    <div class="tags"><span class="tag">旬の言葉</span><span class="tag">ネットスラング</span></div>
+    <h1>ホビ垢とは？「趣味用のアカウント」——垢は汚れではございません、アカウントの当て字ですわ</h1>
+    <p class="lede">「ホビ垢」はSNSで運用する趣味用のアカウントですわ。リサートの2026年12月調査では、2026年の新語・流行語大賞ノミネート30語の一つとして扱われ、認知率は8％でしたの。「垢」がアカウントの当て字であること、本垢・裏垢・推し垢・オタ垢との違いまで出典つきで解説いたしますわ。</p>
+    <p class="meta-line"><span>2026年12月15日 公開</span><span>読了目安 約6分</span></p>
+  </div>
+  <div class="conclusion-box"><div class="cb-label">結論</div><p>ごきげんよう、お嬢様ですわ。「ホビ垢を作りました」「ホビ垢さんと繋がりたい」——SNSで見かけて、「ホビーって模型のことかしら」「垢って汚れのことかしら」と首をかしげた方もいらっしゃるかもしれませんわね。</p>
+<p><b>ホビ垢（ほびあか）</b>は、英語の <b>hobby account</b>、つまり「趣味のアカウント」を縮めた呼び方ですわ。リサートの調査では「SNSで運用する、趣味用のアカウント」と説明されておりますの。日常用のアカウントとは別に、好きなものや趣味の話題を中心に投稿するための場所、と捉えると分かりやすいですわ。</p>
+<ul><li><b>ホビ</b>：hobby（趣味）の略</li><li><b>垢（あか）</b>：アカウントを略した「アカ」に当てた漢字</li></ul>
+<p>つまり「垢」は汚れの意味ではございません。音が同じ「あか」に漢字を当てた、ネットスラングの書き方ですの。</p></div>
+  <aside class="ad-slot ad-slot--top" data-ad-slot="top" aria-label="広告"><p class="ad-slot__label">広告</p><div class="ad-slot__body"><!-- 広告コード（AdSense等）はこの枠内に配置します --><p class="ad-slot__placeholder">広告掲載予定地ですわ</p></div></aside>
+  <nav class="toc"><h2>目次</h2><ol><li><a href="#sec1">広まりの実態：認知率は8％、まだ知らない方の方が多い言葉ですわ</a></li><li><a href="#sec2">由来：「アカウント」の「アカ」に「垢」を当てましたの</a></li><li><a href="#sec3">使い方と例文：趣味用であることを添えると伝わりますわ</a></li><li><a href="#sec4">似た言葉との違い：何を分けるかで呼び方が変わりますわ</a></li><li><a href="#sec5">ビジネスでの言い換え</a></li><li><a href="#sec6">覚え方のコツ：「ホビ＝趣味」「垢＝アカウント」と分けますわ</a></li><li><a href="#sec7">まとめ</a></li></ol></nav>
+  <div class="article-body">
+<h2 id="sec1">広まりの実態：認知率は8％、まだ知らない方の方が多い言葉ですわ</h2>
+<p>マーケティングリサーチ会社リサートが2026年12月4日に行った「流行語に関する調査」（全国在住の20〜59歳の男女400名）では、「ホビ垢」は2026年の新語・流行語大賞ノミネート30語の一つとして扱われ、言葉を知っている人の割合（認知率）は<b>8％</b>でしたわ。</p>
+<p>知っている方が1割に満たない段階ですから、SNSの外では説明なしに通じるとは限りませんわね。逆に言えば、検索して意味を確かめたい方が増える余地のある言葉ですの。なお同調査では、ノミネートのみの語の分類は報道などをもとにリサートがまとめたものと注記されております。ですから本記事でも「ノミネート30語の一つとして扱われ」という、確認できた範囲の書き方にとどめておりますわ。</p>
+<p>界隈の使われ方を分析したKEENの記事では、ホビ垢は推し活やカフェ巡りの様子を、統一された世界観の写真で発信するXのアカウント、またはその発信者を指す言葉と説明されております。単に趣味の情報を集めるだけではなく、「趣味を楽しむ自分の姿や雰囲気を見せる」色合いが強い、という分析ですわ。ただし、これは一つの分析記事の捉え方ですから、すべてのホビ垢に当てはまる決まりではございませんの。</p>
+<h2 id="sec2">由来：「アカウント」の「アカ」に「垢」を当てましたの</h2>
+<p>鍵は後ろの「垢」ですわ。マイナビニュースの解説によりますと、「垢（あか）」とはアカウントを意味するネットスラングで、「アカウント」を略した「アカ」の当て字として「垢」が使われておりますの。本垢、裏垢、趣味垢など、アカウントの種類を表す言葉に広く使われておりますわ。</p>
+<p>前半の「ホビ」は hobby ですわ。趣味を英語で言い換えて縮めたことで、「趣味垢」よりも軽やかで、写真の雰囲気や世界観まで含んだ呼び名として広がった、と捉えると分かりやすいですわね。ただし、いつ・どこで最初に使われたかまでを一次出典で確認できておりませんから、発祥の年や人物は断定いたしませんの。</p>
+<h2 id="sec3">使い方と例文：趣味用であることを添えると伝わりますわ</h2>
+<ul><li>「日常用とは別に、推し活の写真を載せるホビ垢を作りましたわ」（趣味用のアカウントを作った、という意味）</li><li>「ホビ垢では、カフェで撮った写真を中心に投稿しておりますの」（投稿内容の中心を示す言い方）</li><li>「ホビ垢さんと繋がりたいですわ」（同じ趣味用アカウントの持ち主と交流したい、という募集の言い方）</li></ul>
+<p>相手が言葉を知らない可能性がございますから、初めて使う場面では「趣味用のアカウントです」と一言添えるのが親切ですわ。</p>
+<aside class="ad-slot ad-slot--mid" data-ad-slot="mid" aria-label="広告"><p class="ad-slot__label">広告</p><div class="ad-slot__body"><!-- 広告コード（AdSense等）はこの枠内に配置します --><p class="ad-slot__placeholder">広告掲載予定地ですわ</p></div></aside>
+<h2 id="sec4">似た言葉との違い：何を分けるかで呼び方が変わりますわ</h2>
+<table class="cmp"><thead><tr><th>言葉</th><th>意味</th><th>ホビ垢との違い</th></tr></thead><tbody><tr><td>ホビ垢</td><td>SNSで運用する、趣味用のアカウント</td><td>本人ですわ。趣味や推し活を楽しむ様子、写真の世界観まで含めて語られることがございますの</td></tr><tr><td>本垢（ほんあか）</td><td>メインに使うアカウント</td><td>日常用の中心ですわ。ホビ垢は、それとは別に作ることが多いですの</td></tr><tr><td>裏垢（うらあか）</td><td>本音などを出す、隠れたアカウント</td><td>「隠しているかどうか」で分ける呼び方ですわ。趣味用とは限りませんの</td></tr><tr><td>推し垢</td><td>推し活の状況を報告するためのアカウント</td><td>話題が特定の推しに寄りますわ。ホビ垢は趣味全般や見せ方まで広く捉えられますの</td></tr><tr><td>オタ垢</td><td>アニメ・漫画・芸能などの追っかけが趣味の場合のアカウント</td><td>趣味のジャンルで分ける呼び方ですわ。ホビ垢と重なる場合もございますの</td></tr><tr><td>趣味垢</td><td>趣味の話題を共有するアカウント</td><td>意味は最も近い仲間ですわ。「ホビ垢」の方が、写真の雰囲気や世界観を意識した使われ方で語られやすいですの</td></tr></tbody></table>
+<p>見分け方は、「何で分けているか」ですわ。メインかどうかなら本垢、隠すかどうかなら裏垢、話題が趣味なら趣味垢やホビ垢、特定の推しなら推し垢ですの。呼び分けに公的な基準はございませんから、同じアカウントをどう呼ぶかは持ち主次第ですわね。</p>
+<h2 id="sec5">ビジネスでの言い換え</h2>
+<p>認知率8％の流行の言葉ですから、改まった文書やお客様への文章では避けるのが無難ですわ。</p>
+<ul><li>趣味用であることを伝えたいとき：「趣味用のアカウント」「趣味の投稿用のアカウント」</li><li>投稿内容を伝えたいとき：「推し活の写真を中心に投稿するアカウント」</li><li>社内のSNS運用の資料では、初出で「ホビ垢（趣味用のアカウント）」と説明を添えますわ</li></ul>
+<p>特に、知らない方が「垢＝汚れ」と誤解するおそれがございますから、説明なしで使うのは避けたいところですわね。</p>
+<h2 id="sec6">覚え方のコツ：「ホビ＝趣味」「垢＝アカウント」と分けますわ</h2>
+<ul><li>ホビ垢＝hobby account＝趣味用のアカウントですわ</li><li>「垢」は汚れではなく、「アカ（アカウント）」への当て字ですの</li><li>本垢はメイン、裏垢は隠れた場所、推し垢は推し中心、と分けると整理できますわ</li><li>リサート調査の認知率は8％。説明を添えると親切ですの</li></ul>
+<h2 id="sec7">まとめ</h2>
+<ul><li>ホビ垢は、SNSで運用する趣味用のアカウントですわ。hobby account を縮めた呼び方ですの</li><li>「垢」はアカウントを略した「アカ」への当て字で、汚れの意味ではございません</li><li>リサートの2026年12月調査（20〜59歳400名）では、2026年の新語・流行語大賞ノミネート30語の一つとして扱われ、認知率は8％でしたわ</li><li>KEENの分析では、推し活やカフェ巡りの様子を統一された世界観の写真で発信するアカウントとして説明されております。ただし、すべてのホビ垢に当てはまる決まりではございません</li><li>本垢・裏垢・推し垢・オタ垢とは、何で分けているかが違います。ビジネス文書では「趣味用のアカウント」と言い換えるのが確実ですわ</li></ul>
+  </div>
+  <div class="sources"><h2>出典</h2><ul><li>リサート「流行語に関する調査」（2026年12月4日実施、全国在住の20〜59歳の男女400名。「ホビ垢」は2026年の新語・流行語大賞ノミネート30語の一つとして扱われ「SNSで運用する、趣味用のアカウント」、認知率8％。ノミネートのみの語の分類は報道などをもとにリサートがまとめた旨の注記あり） <a href="https://prtimes.jp/main/html/rd/p/000000016.000187532.html">https://prtimes.jp/main/html/rd/p/000000016.000187532.html</a></li><li>KEEN「2026年最新版：『ホビ垢』解説」（hobby account の略で、推し活やカフェ巡りの様子を統一された世界観の写真で発信するXのアカウント、またはその発信者を指す、という分析） <a href="https://keen-inc.com/post/hobby-account-2026">https://keen-inc.com/post/hobby-account-2026</a></li><li>マイナビニュース「リア垢の意味とは？本垢との違いって？『裏垢』『趣味垢』なども一緒に紹介」（「垢」はアカウントを略した「アカ」の当て字、本垢はメイン、裏垢は本音、趣味垢は趣味の話題、オタ垢はアニメ・漫画・芸能の追っかけの場合、など） <a href="https://news.mynavi.jp/article/20240115-2815717/">https://news.mynavi.jp/article/20240115-2815717/</a></li></ul></div>
+  <div class="related"><h2>こちらの言葉もいかがですの</h2><div class="related-grid"><a class="related-card" href="/ojousama/kaisetsu/setlog"><span class="rw">setlog（セットログ）</span><p>1時間ごとに約2秒撮ると1日分が1本にまとまるアプリですわ。認知率13％ですの。</p></a><a class="related-card" href="/ojousama/kaisetsu/sumaho-noujou"><span class="rw">スマホ農場</span><p>多数のスマホで「いいね」や再生数を水増しする拠点・仕組みですわ。クリックファームやスマート農業との違いも解説いたしますの。</p></a></div></div>
+<aside class="ad-slot ad-slot--bottom" data-ad-slot="bottom" aria-label="広告"><p class="ad-slot__label">広告</p><div class="ad-slot__body"><!-- 広告コード（AdSense等）はこの枠内に配置します --><p class="ad-slot__placeholder">広告掲載予定地ですわ</p></div></aside>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <p>「お嬢様が解説しますわ」は、気になる言葉の意味・由来・使い方を、お嬢様言葉で丁寧に解説する調べ物サロンですわ。意味だけで終わらせず、由来と違いまでご案内いたしますの。</p>
+      <p><a href="/ojousama/kaisetsu#salon">言葉のサロンへ戻る</a>　<a href="/ojousama/kaisetsu/about">このサロンについて</a>　<a href="/ojousama/kaisetsu/privacy">プライバシーポリシー</a></p>
+    </div>
+    <p class="fine">出典は各記事の末尾に明記しております。調査の数字は文化庁「国語に関する世論調査」など、確認できたものだけを載せておりますわ。</p>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.check-list li').forEach(function(li){
+  li.addEventListener('click', function(){ li.classList.toggle('on'); });
+});
+</script>
+<script src="/ad.js" defer></script>
+</body>
+</html>

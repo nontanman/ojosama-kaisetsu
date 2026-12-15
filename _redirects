@@ -40,6 +40,24 @@
 /ojousama/kaisetsu/suzushii-kao /suzushii-kao 200
 /ojousama/kaisetsu/ugatta-mikata /ugatta-mikata 200
 /ojousama/kaisetsu/ukiashidatsu /ukiashidatsu 200
+/ojousama/kaisetsu/hobiaka /hobiaka 200
+/ojousama/kaisetsu/shiwasu /shiwasu 200
+/ojousama/kaisetsu/equal-earth /equal-earth 200
+/ojousama/kaisetsu/pickleball /pickleball 200
+/ojousama/kaisetsu/dake-bento /dake-bento 200
+/ojousama/kaisetsu/setlog /setlog 200
+/ojousama/kaisetsu/squeeze /squeeze 200
+/ojousama/kaisetsu/data-center /data-center 200
+/ojousama/kaisetsu/short-sleeper /short-sleeper 200
+/ojousama/kaisetsu/nagare-ni-sao-sasu /nagare-ni-sao-sasu 200
+/ojousama/kaisetsu/buzen /buzen 200
+/ojousama/kaisetsu/on-no-ji /on-no-ji 200
+/ojousama/kaisetsu/himotoku /himotoku 200
+/ojousama/kaisetsu/funpanmono /funpanmono 200
+/ojousama/kaisetsu/kakyou /kakyou 200
+/ojousama/kaisetsu/sekenzure /sekenzure 200
+/ojousama/kaisetsu/mimizawari /mimizawari 200
+/ojousama/kaisetsu/subekaraku /subekaraku 200
 /ojousama/kaisetsu/about /about 200
 
 # --- 旧URL（拡張子なし）から新URLへ (301) ---
@@ -88,6 +106,42 @@
 /ugatta-mikata /ojousama/kaisetsu/ugatta-mikata 301
 
 /ukiashidatsu /ojousama/kaisetsu/ukiashidatsu 301
+
+/hobiaka /ojousama/kaisetsu/hobiaka 301
+
+/shiwasu /ojousama/kaisetsu/shiwasu 301
+
+/equal-earth /ojousama/kaisetsu/equal-earth 301
+
+/pickleball /ojousama/kaisetsu/pickleball 301
+
+/dake-bento /ojousama/kaisetsu/dake-bento 301
+
+/setlog /ojousama/kaisetsu/setlog 301
+
+/squeeze /ojousama/kaisetsu/squeeze 301
+
+/data-center /ojousama/kaisetsu/data-center 301
+
+/short-sleeper /ojousama/kaisetsu/short-sleeper 301
+
+/nagare-ni-sao-sasu /ojousama/kaisetsu/nagare-ni-sao-sasu 301
+
+/buzen /ojousama/kaisetsu/buzen 301
+
+/on-no-ji /ojousama/kaisetsu/on-no-ji 301
+
+/himotoku /ojousama/kaisetsu/himotoku 301
+
+/funpanmono /ojousama/kaisetsu/funpanmono 301
+
+/kakyou /ojousama/kaisetsu/kakyou 301
+
+/sekenzure /ojousama/kaisetsu/sekenzure 301
+
+/mimizawari /ojousama/kaisetsu/mimizawari 301
+
+/subekaraku /ojousama/kaisetsu/subekaraku 301
 
 # --- このサロンについて ---
 /ojousama/kaisetsu/about.html /ojousama/kaisetsu/about 301
