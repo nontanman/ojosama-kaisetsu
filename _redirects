@@ -58,6 +58,12 @@
 /ojousama/kaisetsu/sekenzure /sekenzure 200
 /ojousama/kaisetsu/mimizawari /mimizawari 200
 /ojousama/kaisetsu/subekaraku /subekaraku 200
+/ojousama/kaisetsu/marumaru-zukare /marumaru-zukare 200
+/ojousama/kaisetsu/slopaganda /slopaganda 200
+/ojousama/kaisetsu/ino-tadataka-kaiwai /ino-tadataka-kaiwai 200
+/ojousama/kaisetsu/sha-ni-kamaeru /sha-ni-kamaeru 200
+/ojousama/kaisetsu/shiraha-no-ya /shiraha-no-ya 200
+/ojousama/kaisetsu/ma-ga-motenai /ma-ga-motenai 200
 /ojousama/kaisetsu/about /about 200
 
 # --- 旧URL（拡張子なし）から新URLへ (301) ---
@@ -142,6 +148,18 @@
 /mimizawari /ojousama/kaisetsu/mimizawari 301
 
 /subekaraku /ojousama/kaisetsu/subekaraku 301
+
+/marumaru-zukare /ojousama/kaisetsu/marumaru-zukare 301
+
+/slopaganda /ojousama/kaisetsu/slopaganda 301
+
+/ino-tadataka-kaiwai /ojousama/kaisetsu/ino-tadataka-kaiwai 301
+
+/sha-ni-kamaeru /ojousama/kaisetsu/sha-ni-kamaeru 301
+
+/shiraha-no-ya /ojousama/kaisetsu/shiraha-no-ya 301
+
+/ma-ga-motenai /ojousama/kaisetsu/ma-ga-motenai 301
 
 # --- このサロンについて ---
 /ojousama/kaisetsu/about.html /ojousama/kaisetsu/about 301
