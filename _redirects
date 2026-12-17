@@ -64,6 +64,12 @@
 /ojousama/kaisetsu/sha-ni-kamaeru /sha-ni-kamaeru 200
 /ojousama/kaisetsu/shiraha-no-ya /shiraha-no-ya 200
 /ojousama/kaisetsu/ma-ga-motenai /ma-ga-motenai 200
+/ojousama/kaisetsu/touji /touji 200
+/ojousama/kaisetsu/microdrama /microdrama 200
+/ojousama/kaisetsu/keshiki /keshiki 200
+/ojousama/kaisetsu/akuun-ga-tsuyoi /akuun-ga-tsuyoi 200
+/ojousama/kaisetsu/hiki-komogomo /hiki-komogomo 200
+/ojousama/kaisetsu/nieyu-wo-nomasareru /nieyu-wo-nomasareru 200
 /ojousama/kaisetsu/about /about 200
 
 # --- 旧URL（拡張子なし）から新URLへ (301) ---
@@ -160,6 +166,18 @@
 /shiraha-no-ya /ojousama/kaisetsu/shiraha-no-ya 301
 
 /ma-ga-motenai /ojousama/kaisetsu/ma-ga-motenai 301
+
+/touji /ojousama/kaisetsu/touji 301
+
+/microdrama /ojousama/kaisetsu/microdrama 301
+
+/keshiki /ojousama/kaisetsu/keshiki 301
+
+/akuun-ga-tsuyoi /ojousama/kaisetsu/akuun-ga-tsuyoi 301
+
+/hiki-komogomo /ojousama/kaisetsu/hiki-komogomo 301
+
+/nieyu-wo-nomasareru /ojousama/kaisetsu/nieyu-wo-nomasareru 301
 
 # --- このサロンについて ---
 /ojousama/kaisetsu/about.html /ojousama/kaisetsu/about 301
