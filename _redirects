@@ -70,6 +70,12 @@
 /ojousama/kaisetsu/akuun-ga-tsuyoi /akuun-ga-tsuyoi 200
 /ojousama/kaisetsu/hiki-komogomo /hiki-komogomo 200
 /ojousama/kaisetsu/nieyu-wo-nomasareru /nieyu-wo-nomasareru 200
+/ojousama/kaisetsu/toshinose /toshinose 200
+/ojousama/kaisetsu/vibe-coding /vibe-coding 200
+/ojousama/kaisetsu/tsuka-no-naka /tsuka-no-naka 200
+/ojousama/kaisetsu/niyakeru /niyakeru 200
+/ojousama/kaisetsu/katsuai-suru /katsuai-suru 200
+/ojousama/kaisetsu/mato-wo-iru /mato-wo-iru 200
 /ojousama/kaisetsu/about /about 200
 
 # --- 旧URL（拡張子なし）から新URLへ (301) ---
@@ -178,6 +184,18 @@
 /hiki-komogomo /ojousama/kaisetsu/hiki-komogomo 301
 
 /nieyu-wo-nomasareru /ojousama/kaisetsu/nieyu-wo-nomasareru 301
+
+/toshinose /ojousama/kaisetsu/toshinose 301
+
+/vibe-coding /ojousama/kaisetsu/vibe-coding 301
+
+/tsuka-no-naka /ojousama/kaisetsu/tsuka-no-naka 301
+
+/niyakeru /ojousama/kaisetsu/niyakeru 301
+
+/katsuai-suru /ojousama/kaisetsu/katsuai-suru 301
+
+/mato-wo-iru /ojousama/kaisetsu/mato-wo-iru 301
 
 # --- このサロンについて ---
 /ojousama/kaisetsu/about.html /ojousama/kaisetsu/about 301
