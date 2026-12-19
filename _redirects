@@ -76,6 +76,11 @@
 /ojousama/kaisetsu/niyakeru /niyakeru 200
 /ojousama/kaisetsu/katsuai-suru /katsuai-suru 200
 /ojousama/kaisetsu/mato-wo-iru /mato-wo-iru 200
+/ojousama/kaisetsu/goyou-osame /goyou-osame 200
+/ojousama/kaisetsu/ai-agent /ai-agent 200
+/ojousama/kaisetsu/ikari-shinto-ni-hassuru /ikari-shinto-ni-hassuru 200
+/ojousama/kaisetsu/toritsuku-shima-mo-nai /toritsuku-shima-mo-nai 200
+/ojousama/kaisetsu/omei-bankai /omei-bankai 200
 /ojousama/kaisetsu/about /about 200
 
 # --- 旧URL（拡張子なし）から新URLへ (301) ---
@@ -196,6 +201,16 @@
 /katsuai-suru /ojousama/kaisetsu/katsuai-suru 301
 
 /mato-wo-iru /ojousama/kaisetsu/mato-wo-iru 301
+
+/goyou-osame /ojousama/kaisetsu/goyou-osame 301
+
+/ai-agent /ojousama/kaisetsu/ai-agent 301
+
+/ikari-shinto-ni-hassuru /ojousama/kaisetsu/ikari-shinto-ni-hassuru 301
+
+/toritsuku-shima-mo-nai /ojousama/kaisetsu/toritsuku-shima-mo-nai 301
+
+/omei-bankai /ojousama/kaisetsu/omei-bankai 301
 
 # --- このサロンについて ---
 /ojousama/kaisetsu/about.html /ojousama/kaisetsu/about 301
