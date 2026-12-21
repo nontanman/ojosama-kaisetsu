@@ -81,6 +81,18 @@
 /ojousama/kaisetsu/ikari-shinto-ni-hassuru /ikari-shinto-ni-hassuru 200
 /ojousama/kaisetsu/toritsuku-shima-mo-nai /toritsuku-shima-mo-nai 200
 /ojousama/kaisetsu/omei-bankai /omei-bankai 200
+/ojousama/kaisetsu/meroi /meroi 200
+/ojousama/kaisetsu/shabai /shabai 200
+/ojousama/kaisetsu/gengoka /gengoka 200
+/ojousama/kaisetsu/hinshuku-wo-kau /hinshuku-wo-kau 200
+/ojousama/kaisetsu/indou-wo-watasu /indou-wo-watasu 200
+/ojousama/kaisetsu/wara-wo-mo-tsukamu /wara-wo-mo-tsukamu 200
+/ojousama/kaisetsu/reishou /reishou 200
+/ojousama/kaisetsu/serogaki /serogaki 200
+/ojousama/kaisetsu/bounenkai /bounenkai 200
+/ojousama/kaisetsu/origamitsuki-osumitsuki /origamitsuki-osumitsuki 200
+/ojousama/kaisetsu/me-kara-uroko /me-kara-uroko 200
+/ojousama/kaisetsu/ichimoku-oku /ichimoku-oku 200
 /ojousama/kaisetsu/about /about 200
 
 # --- 旧URL（拡張子なし）から新URLへ (301) ---
@@ -211,6 +223,30 @@
 /toritsuku-shima-mo-nai /ojousama/kaisetsu/toritsuku-shima-mo-nai 301
 
 /omei-bankai /ojousama/kaisetsu/omei-bankai 301
+
+/meroi /ojousama/kaisetsu/meroi 301
+
+/shabai /ojousama/kaisetsu/shabai 301
+
+/gengoka /ojousama/kaisetsu/gengoka 301
+
+/hinshuku-wo-kau /ojousama/kaisetsu/hinshuku-wo-kau 301
+
+/indou-wo-watasu /ojousama/kaisetsu/indou-wo-watasu 301
+
+/wara-wo-mo-tsukamu /ojousama/kaisetsu/wara-wo-mo-tsukamu 301
+
+/reishou /ojousama/kaisetsu/reishou 301
+
+/serogaki /ojousama/kaisetsu/serogaki 301
+
+/bounenkai /ojousama/kaisetsu/bounenkai 301
+
+/origamitsuki-osumitsuki /ojousama/kaisetsu/origamitsuki-osumitsuki 301
+
+/me-kara-uroko /ojousama/kaisetsu/me-kara-uroko 301
+
+/ichimoku-oku /ojousama/kaisetsu/ichimoku-oku 301
 
 # --- このサロンについて ---
 /ojousama/kaisetsu/about.html /ojousama/kaisetsu/about 301
