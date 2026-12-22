@@ -94,6 +94,12 @@
 /ojousama/kaisetsu/me-kara-uroko /me-kara-uroko 200
 /ojousama/kaisetsu/ichimoku-oku /ichimoku-oku 200
 /ojousama/kaisetsu/about /about 200
+/ojousama/kaisetsu/oomisoka /oomisoka 200
+/ojousama/kaisetsu/ninenmairi-joyamoude /ninenmairi-joyamoude 200
+/ojousama/kaisetsu/wildcard-haishafukkatsusen /wildcard-haishafukkatsusen 200
+/ojousama/kaisetsu/te-wo-komaneku /te-wo-komaneku 200
+/ojousama/kaisetsu/futatsu-henji /futatsu-henji 200
+/ojousama/kaisetsu/setsujoku /setsujoku 200
 
 # --- 旧URL（拡張子なし）から新URLへ (301) ---
 # .html 付きURLは Pages 組み込みの正規化（.html → 拡張子なし）で処理され、続けてこの301が適用される想定
@@ -247,6 +253,18 @@
 /me-kara-uroko /ojousama/kaisetsu/me-kara-uroko 301
 
 /ichimoku-oku /ojousama/kaisetsu/ichimoku-oku 301
+
+/oomisoka /ojousama/kaisetsu/oomisoka 301
+
+/ninenmairi-joyamoude /ojousama/kaisetsu/ninenmairi-joyamoude 301
+
+/wildcard-haishafukkatsusen /ojousama/kaisetsu/wildcard-haishafukkatsusen 301
+
+/te-wo-komaneku /ojousama/kaisetsu/te-wo-komaneku 301
+
+/futatsu-henji /ojousama/kaisetsu/futatsu-henji 301
+
+/setsujoku /ojousama/kaisetsu/setsujoku 301
 
 # --- このサロンについて ---
 /ojousama/kaisetsu/about.html /ojousama/kaisetsu/about 301
