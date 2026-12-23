@@ -101,6 +101,13 @@
 /ojousama/kaisetsu/futatsu-henji /futatsu-henji 200
 /ojousama/kaisetsu/setsujoku /setsujoku 200
 
+/ojousama/kaisetsu/ganjitsu-gantan /ganjitsu-gantan 200
+/ojousama/kaisetsu/nengajou-jimai /nengajou-jimai 200
+/ojousama/kaisetsu/shirankedo /shirankedo 200
+/ojousama/kaisetsu/kanhatsu-wo-irezu /kanhatsu-wo-irezu 200
+/ojousama/kaisetsu/kitoku /kitoku 200
+/ojousama/kaisetsu/kiraboshi-no-gotoku /kiraboshi-no-gotoku 200
+
 # --- 旧URL（拡張子なし）から新URLへ (301) ---
 # .html 付きURLは Pages 組み込みの正規化（.html → 拡張子なし）で処理され、続けてこの301が適用される想定
 /aokippu /ojousama/kaisetsu/aokippu 301
@@ -265,6 +272,18 @@
 /futatsu-henji /ojousama/kaisetsu/futatsu-henji 301
 
 /setsujoku /ojousama/kaisetsu/setsujoku 301
+
+/ganjitsu-gantan /ojousama/kaisetsu/ganjitsu-gantan 301
+
+/nengajou-jimai /ojousama/kaisetsu/nengajou-jimai 301
+
+/shirankedo /ojousama/kaisetsu/shirankedo 301
+
+/kanhatsu-wo-irezu /ojousama/kaisetsu/kanhatsu-wo-irezu 301
+
+/kitoku /ojousama/kaisetsu/kitoku 301
+
+/kiraboshi-no-gotoku /ojousama/kaisetsu/kiraboshi-no-gotoku 301
 
 # --- このサロンについて ---
 /ojousama/kaisetsu/about.html /ojousama/kaisetsu/about 301
