@@ -108,6 +108,13 @@
 /ojousama/kaisetsu/kitoku /kitoku 200
 /ojousama/kaisetsu/kiraboshi-no-gotoku /kiraboshi-no-gotoku 200
 
+/ojousama/kaisetsu/matsu-no-uchi /matsu-no-uchi 200
+/ojousama/kaisetsu/ichiya-kazari /ichiya-kazari 200
+/ojousama/kaisetsu/joya-no-kane /joya-no-kane 200
+/ojousama/kaisetsu/ashi-wo-sukuu /ashi-wo-sukuu 200
+/ojousama/kaisetsu/saihai-wo-furu /saihai-wo-furu 200
+/ojousama/kaisetsu/gekirin-ni-fureru /gekirin-ni-fureru 200
+
 # --- 旧URL（拡張子なし）から新URLへ (301) ---
 # .html 付きURLは Pages 組み込みの正規化（.html → 拡張子なし）で処理され、続けてこの301が適用される想定
 /aokippu /ojousama/kaisetsu/aokippu 301
@@ -284,6 +291,18 @@
 /kitoku /ojousama/kaisetsu/kitoku 301
 
 /kiraboshi-no-gotoku /ojousama/kaisetsu/kiraboshi-no-gotoku 301
+
+/matsu-no-uchi /ojousama/kaisetsu/matsu-no-uchi 301
+
+/ichiya-kazari /ojousama/kaisetsu/ichiya-kazari 301
+
+/joya-no-kane /ojousama/kaisetsu/joya-no-kane 301
+
+/ashi-wo-sukuu /ojousama/kaisetsu/ashi-wo-sukuu 301
+
+/saihai-wo-furu /ojousama/kaisetsu/saihai-wo-furu 301
+
+/gekirin-ni-fureru /ojousama/kaisetsu/gekirin-ni-fureru 301
 
 # --- このサロンについて ---
 /ojousama/kaisetsu/about.html /ojousama/kaisetsu/about 301
