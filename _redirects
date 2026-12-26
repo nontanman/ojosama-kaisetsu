@@ -120,6 +120,12 @@
 /ojousama/kaisetsu/oshimo-osaremo-senu /oshimo-osaremo-senu 200
 /ojousama/kaisetsu/kimo-ni-meijiru /kimo-ni-meijiru 200
 /ojousama/kaisetsu/ninomai-wo-enjiru /ninomai-wo-enjiru 200
+/ojousama/kaisetsu/kadomatsu /kadomatsu 200
+/ojousama/kaisetsu/kagamimochi /kagamimochi 200
+/ojousama/kaisetsu/otoso /otoso 200
+/ojousama/kaisetsu/issen-wo-kakusu /issen-wo-kakusu 200
+/ojousama/kaisetsu/garyou-tensei /garyou-tensei 200
+/ojousama/kaisetsu/okame-hachimoku /okame-hachimoku 200
 
 # --- 旧URL（拡張子なし）から新URLへ (301) ---
 # .html 付きURLは Pages 組み込みの正規化（.html → 拡張子なし）で処理され、続けてこの301が適用される想定
@@ -321,6 +327,18 @@
 /kimo-ni-meijiru /ojousama/kaisetsu/kimo-ni-meijiru 301
 
 /ninomai-wo-enjiru /ojousama/kaisetsu/ninomai-wo-enjiru 301
+
+/kadomatsu /ojousama/kaisetsu/kadomatsu 301
+
+/kagamimochi /ojousama/kaisetsu/kagamimochi 301
+
+/otoso /ojousama/kaisetsu/otoso 301
+
+/issen-wo-kakusu /ojousama/kaisetsu/issen-wo-kakusu 301
+
+/garyou-tensei /ojousama/kaisetsu/garyou-tensei 301
+
+/okame-hachimoku /ojousama/kaisetsu/okame-hachimoku 301
 
 # --- このサロンについて ---
 /ojousama/kaisetsu/about.html /ojousama/kaisetsu/about 301
