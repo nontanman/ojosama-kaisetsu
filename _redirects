@@ -377,6 +377,24 @@
 /ojousama/kaisetsu/goetsu-doushuu /goetsu-doushuu 200
 /goetsu-doushuu /ojousama/kaisetsu/goetsu-doushuu 301
 
+/ojousama/kaisetsu/omikuji /omikuji 200
+/omikuji /ojousama/kaisetsu/omikuji 301
+
+/ojousama/kaisetsu/kumochi-fukumochi /kumochi-fukumochi 200
+/kumochi-fukumochi /ojousama/kaisetsu/kumochi-fukumochi 301
+
+/ojousama/kaisetsu/kinga-shinnen /kinga-shinnen 200
+/kinga-shinnen /ojousama/kaisetsu/kinga-shinnen 301
+
+/ojousama/kaisetsu/gashin-shoutan /gashin-shoutan 200
+/gashin-shoutan /ojousama/kaisetsu/gashin-shoutan 301
+
+/ojousama/kaisetsu/shimen-soka /shimen-soka 200
+/shimen-soka /ojousama/kaisetsu/shimen-soka 301
+
+/ojousama/kaisetsu/chousan-boshi /chousan-boshi 200
+/chousan-boshi /ojousama/kaisetsu/chousan-boshi 301
+
 # --- このサロンについて ---
 /ojousama/kaisetsu/about.html /ojousama/kaisetsu/about 301
 
